@@ -1,4 +1,4 @@
-// File: C:\Users\Msi Thin15\Downloads\project-soju\src\app\chat\page.js
+// File: C:\Users\Msi Thin15\Downloads\JU\src\app\chat\page.js
 import * as entry from '../../../../src/app/chat/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

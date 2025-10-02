@@ -1,4 +1,4 @@
-// File: C:\Users\Msi Thin15\Downloads\project-soju\src\app\api\chat\route.js
+// File: C:\Users\Msi Thin15\Downloads\JU\src\app\api\chat\route.js
 import * as entry from '../../../../../src/app/api/chat/route.js'
 import type { NextRequest } from 'next/server.js'
 

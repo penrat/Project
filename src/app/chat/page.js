@@ -157,10 +157,10 @@ export default function SojuAIChat() {
           text: 'text-white',
           sidebarBg: 'bg-gray-900',
           border: 'border-gray-700',
-          inputBg: 'bg-gray-800',
+          inputBg: 'bg-gray-500',
           buttonHover: 'hover:bg-gray-800',
           messageUserBg: 'bg-blue-600',
-          messageAssistantBg: 'bg-gray-800',
+          messageAssistantBg: 'bg-gray-500',
           messageErrorBg: 'bg-red-900',
         };
       case 'gray':
